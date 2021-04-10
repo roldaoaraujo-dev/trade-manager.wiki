@@ -12,32 +12,16 @@ The position sizing is calculated based on the following variables:
   How to calculate:
   High of the last candle + cents by stock price range(The range is define below)
   
-  Cents to add by stock range price table:
+Cents to add by stock range price table:
 
-
-| Min($)  |  Max($)   |                     |
-| ------------------- | ------------------- |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
+| **Min($)**|**Max($)**|**Cents($)**|
+|---|---|---|
+|0|5|0.01|
+|5|10|0.02|
+|10|50|0.03|
+|50|100|0.05|
+|100|100+|0.10|
 	
-	
-	
-	0
-	5
-	0.01
-	5
-	10
-	0.02
-	10
-	50
-	0.03
-	50
-	100
-	0.05
-	100
-	100+
-	0.10
-
 - Entry limit price:
   This is the most the user is willing to pay to enter the trade. If the stock goes above/below this prices the buy/sell order will not be executed.
   
