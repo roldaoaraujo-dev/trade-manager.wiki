@@ -13,9 +13,15 @@ The position sizing is calculated based on the following variables:
   High of the last candle + cents by stock price range(The range is define below)
   
   Cents to add by stock range price table:
-	Min($)
-	Max($)
-	Cents($)
+
+
+| Min($)  |  Max($)   |                     |
+| ------------------- | ------------------- |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+	
+	
+	
 	0
 	5
 	0.01
