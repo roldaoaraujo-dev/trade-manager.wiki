@@ -1,1 +1,1 @@
-[Trade Manager Data Model](https://ibb.co/7y6FcnP)
+![Trade Manager Data Model](https://ibb.co/7y6FcnP)
