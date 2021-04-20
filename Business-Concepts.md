@@ -5,22 +5,22 @@ The position sizing calculation also takes in consideration the strategy that is
 
 Currently, the strategies are:
 
-Bounce
-Impulse Pull Back
-Bollinger Band Mean Reversal
-Capitulation
+* Bounce
+* Impulse Pull Back
+* Bollinger Band Mean Reversal
+* Capitulation
 
 ## Indicators
-The position sizing calculation also takes in consideration the strategy that is being used by the user to take a trade and the indicators used in this strategy.
+The position sizing calculation also takes into consideration the strategy that is being used by the user to take a trade and the indicators used in this strategy.
 
 And the indicators are the following:
-- ATR
-- Stochastics
-- Bollinger Band
-- Simple Moving Average
-- Exponential moving average
-- Relative Strength
-- Volume
+ATR
+Stochastics
+Bollinger Band
+Simple Moving Average
+Exponential moving average
+Relative Strength
+Volume
 
 
 ## Risk Management
